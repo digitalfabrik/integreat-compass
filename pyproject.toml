@@ -93,7 +93,7 @@ dev-pinned = [
     "dill==0.4.1",
     "distlib==0.4.3",
     "djlint==1.40.0",
-    "docutils==0.22.4",
+    "docutils==0.23.1",
     "EditorConfig==0.17.1",
     "execnet==2.1.2",
     "filelock==4.3.0",
